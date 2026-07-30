@@ -1,0 +1,57 @@
+:root {
+  --wine: #5C2A3C;
+  --wine-dark: #4A1F2E;
+  --champagne: #F7F1E8;
+  --sage: #8FA377;
+  --gold: #B8924A;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: var(--champagne);
+  color: #3A2E33;
+}
+
+h1, h2, h3, .navbar-brand { font-family: 'Playfair Display', serif; color: var(--wine-dark); }
+
+.navbar-custom {
+  background: rgba(247, 241, 232, 0.96);
+  border-bottom: 1px solid #E4D7C6;
+}
+.navbar-brand span { color: var(--gold); font-style: italic; }
+.nav-link { text-transform: uppercase; font-size: .85rem; letter-spacing: .04em; color: var(--wine-dark) !important; }
+
+.btn-book {
+  background: var(--wine);
+  color: var(--champagne) !important;
+  border: 1px solid var(--wine);
+  border-radius: 2px;
+  text-transform: uppercase;
+  font-size: .85rem;
+  letter-spacing: .05em;
+}
+.btn-book:hover { background: var(--wine-dark); color: var(--champagne); }
+
+.hero-section {
+  padding: 6rem 0 5rem;
+  background: linear-gradient(180deg, #F7F1E8 0%, #EFDFE1 100%);
+}
+.eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .8rem; color: var(--sage); }
+.hero-lead { max-width: 620px; color: #5C4B52; }
+
+.section-alt { background: #FBF7F1; }
+
+.about-img { border: 1px solid #E4D7C6; }
+
+.service-card { border: 1px solid #E4D7C6; border-top: 3px solid var(--sage); border-radius: 4px; }
+
+.pricing-table thead th { background: var(--wine); color: var(--champagne); }
+.pricing-table caption { caption-side: top; color: #8A7A80; }
+
+.carousel-img { height: 460px; object-fit: cover; }
+
+.site-footer { background: var(--wine-dark); color: #E9DCCF; font-size: .85rem; }
+
+@media (max-width: 576px) {
+  .carousel-img { height: 260px; }
+}
